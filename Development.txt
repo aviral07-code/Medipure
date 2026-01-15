@@ -1,0 +1,23 @@
+Server: Ethereum---Ethereum is a decentralized, open source, and distributed computing platform that enables the creation of smart contracts and decentralized applications, also known as dapps. Smart contracts are computer protocols that facilitate, verify, or enforce the negotiation and performance of some sort of agreement. For instance, a smart contract could be used to represent a legal contract emulating the logic of contractual clauses or a financial contract specifying responsibilities of the counterparts and automated flows of value.
+A smart contract is pretty much exactly what you think it would be: it’s an auto-executing, programmed agreement that is recorded on the Ethereum blockchain.
+
+Ganache(LOCAL HOST)---Ganache is a personal blockchain for rapid Ethereum and Corda distributed application development. You can use Ganache across the entire development cycle; enabling you to develop, deploy, and test your dApps in a safe and deterministic environment.
+
+Rinkebytestnet (ONLINE SERVER)---Rinkeby is an Ethereum testnet (or test network). Testnets are typically used by developers to run "tests" for their application or software.
+
+Language: Solidity--- Designed to target the Ethereum Virtual Machine.Solidity is an object-oriented, high-level language for implementing smart contracts. Smart contracts are programs which govern the behaviour of accounts within the Ethereum state.Solidity is statically typed, supports inheritance, libraries and complex user-defined types among other features.
+With Solidity you can create contracts for uses such as voting, crowdfunding, blind auctions, and multi-signature wallets.
+
+Compiler: Truffle
+
+Firebase: NoSQL--- Realtime database ( Firebase authentication for login authentication)
+
+Connection: Web3(REACT)---When it comes to Ethereum development, Web3. js is the go to library. It serves as the best way to develop a website/client application that interacts with the Ethereum blockchain.
+
+Front end: Reactjs- WEBSITE
+           React Native- APP/iOS---React Native is an open-source JavaScript framework used for developing a mobile application for iOS, Android, and Windows. It uses only JavaScript to build a cross-platform mobile app. React Native is the same as React, but it uses native components instead of using web components as building blocks. It targets mobile platforms rather than the browser.
+
+                   
+
+
+  
